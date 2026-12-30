@@ -1,16 +1,20 @@
-## Hi there 👋
+<p align="center">
+  <img
+    src="./neuroscience-banner.jpg"
+    width="100%"
+    alt="Cognitive Neuroscience Banner"
+  />
+</p>
 
-<!--
-**Leila-Halaji/Leila-Halaji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Leila!</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <i>PhD Applicant | Cognitive Neuroscience</i>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+
+I hold an M.A. in Clinical Psychology. My interest lies in studying the brain using tools such as neuroimaging and brain stimulation, with the goal of understanding its underlying structures and cognitive functions.
